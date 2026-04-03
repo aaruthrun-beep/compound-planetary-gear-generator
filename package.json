@@ -1,0 +1,15 @@
+{
+  "name": "gear-generator",
+  "version": "1.0.0",
+  "description": "Premium Differential Planetary Gearbox Calculator",
+  "main": "main.js",
+  "scripts": {
+    "start": "npx -y live-server --port=8080 --no-browser"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
